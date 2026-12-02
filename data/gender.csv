@@ -37,6 +37,7 @@ name,source,gender,wikidata,type
 "Rue des Roseaux",wikidata,-,Q2734060,way
 "Rue du Charron",wikidata,-,Q833418,way
 "Rue du Hainaut",wikidata,-,Q1129,way
+"Rue du Ménil",wikidata,-,Q26158,way
 "Place Abbé Renard",csv+wikidata,?,Q164294,way
 "Avenue Béatrice de Cusance",wikidata,F,Q660224,way
 "Avenue Reine Astrid",wikidata,F,Q230238,way

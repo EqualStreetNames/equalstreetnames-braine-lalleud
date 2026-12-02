@@ -140,6 +140,7 @@ B,,,,way
 "Boulevard d'Angleterre",,,,way
 "Boulevard de France",,,,way
 "Boulevard de l'Alliance",,,,way
+"Bruyère des Badauds",,,,way
 C,,,,way
 "C I",,,,way
 "C II",,,,way
@@ -163,7 +164,6 @@ C,,,,way
 "Chemin Baty d'Hulencourt",,,,way
 "Chemin Baty de la Croix Charles Boucher",,,,way
 "Chemin Baty de la Justice",,,,way
-"Chemin Bertinchamps",,,,way
 "Chemin Broctiaux",,,,way
 "Chemin Chesseroux",,,,way
 "Chemin Lazard",,,,way
@@ -174,6 +174,7 @@ C,,,,way
 "Chemin à tout vent",,,,way
 "Chemin d'Ophain",,,,way
 "Chemin de Baulers",,,,way
+"Chemin de Bertinchamps",,,,way
 "Chemin de Bois-le-Duc",,,,way
 "Chemin de Haut-Ittre",,,,way
 "Chemin de Nivelles",,,,way
@@ -194,7 +195,7 @@ C,,,,way
 "Chemin de la Praye",,,,way
 "Chemin de la chapelle",,,,way
 "Chemin des Brûlés",,,,way
-"Chemin des Eglantiers",,,,way
+"Chemin des Églantiers",,,,way
 "Chemin des Oisillons",,,,way
 "Chemin des Pères",,,,way
 "Chemin des PetitesBrunes",,,,way
@@ -237,7 +238,6 @@ C,,,,way
 "Chemin le Baty Scolasse",,,,way
 "Chemin n° 8 Piedsente de Braine l'Alleud",,,,way
 "Chemin n°22",,,,way
-"Chemin n°26",,,,way
 "Chemin n°47",,,,way
 "Chemin n°87",,,,way
 "Chemin n°88",,,,way
@@ -350,7 +350,6 @@ R,,,,way
 "Rue Bayard",,,,way
 "Rue Bertinchamp",,,,way
 "Rue Bon Air",,,,way
-"Rue Bruyère des Badauds",,,,way
 "Rue Castor",,,,way
 "Rue Chavée",,,,way
 "Rue Cloquet",,,,way
@@ -378,6 +377,7 @@ R,,,,way
 "Rue Longue",,,,way
 "Rue Motte des Bergers",,,,way
 "Rue Mottet",,,,way
+"Rue Mottet / Sentier du Moulin à Vent",,,,way
 "Rue Palau",,,,way
 "Rue Pergère",,,,way
 "Rue Pré de la blanche Maison",,,,way
@@ -497,7 +497,6 @@ R,,,,way
 "Rue du Château d'eau",,,,way
 "Rue du Chevreuil",,,,way
 "Rue du Cimetière",,,,way
-"Rue du Cimorne",,,,way
 "Rue du Cimorné",,,,way
 "Rue du Coeur d'Or",,,,way
 "Rue du Coin de Terre",,,,way
@@ -518,9 +517,9 @@ R,,,,way
 "Rue du Marais",,,,way
 "Rue du Marché aux Porcs",,,,way
 "Rue du Marteau",,,,way
-"Rue du Ménil",,,,way
 "Rue du Meunier - Mulderstraat",,,,way
 "Rue du Môle",,,,way
+"Rue du Moulin",,,,way
 "Rue du Moulin à Aubes",,,,way
 "Rue du Moulin à Eau",,,,way
 "Rue du Nicage",,,,way
@@ -536,7 +535,7 @@ R,,,,way
 "Rue du Vert Coucou",,,,way
 "Rue du Vieux Foriest",,,,way
 "Rue du Vignoble",,,,way
-"Rue du moulin",,,,way
+"Rue du vieux Foriest",,,,way
 "Rue les Brûlés",,,,way
 "Rue les Culots",,,,way
 "Rue les Hayettes",,,,way
@@ -563,6 +562,7 @@ S,,,,way
 "Sentier Vieille Carrière",,,,way
 "Sentier d'Aigremont",,,,way
 "Sentier de Bon Air",,,,way
+"Sentier de Faux Bien",,,,way
 "Sentier de Saint-Germain",,,,way
 "Sentier de Saint-Zèle",,,,way
 "Sentier de la Berlotte",,,,way
@@ -586,6 +586,7 @@ S,,,,way
 "Sentier du Bon Conseil",,,,way
 "Sentier du Croquillon",,,,way
 "Sentier du Drape",,,,way
+"Sentier du Mayeur",,,,way
 "Sentier du Moulin à Vent",,,,way
 "Sentier du Nicage",,,,way
 "Sentier du Paradis",,,,way
